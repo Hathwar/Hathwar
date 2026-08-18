@@ -5,6 +5,7 @@ Software Developer at **EGDK**, focused on cross-platform mobile app development
 - 📱 Building and maintaining mobile apps with Xamarin.Forms and .NET MAUI
 - ☁️ Working across the Azure ecosystem for app delivery, CI/CD, and cloud services
 - 🤖 Using AI-assisted development (GitHub Copilot, Claude) to speed up day-to-day engineering
+- ⚙️ Driving development & QA automation — moving manual processes to automated, repeatable workflows
 - 🌱 Currently deepening my DevOps and cloud practices around Azure DevOps pipelines
 
 ---
@@ -34,11 +35,17 @@ Software Developer at **EGDK**, focused on cross-platform mobile app development
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat&logo=githubcopilot&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
 
+**Automation**
+![Dev Automation](https://img.shields.io/badge/Development%20Automation-4CAF50?style=flat)
+![QA Automation](https://img.shields.io/badge/QA%20Automation-4CAF50?style=flat)
+
 ---
 
 ### 💼 What I Do
 
 I develop and maintain **cross-platform mobile applications** using Xamarin.Forms and .NET MAUI, integrating REST APIs and local storage (SQLite) with an MVVM architecture. I work with **Azure DevOps** for source control, build/release pipelines, and **App Center** for mobile distribution and monitoring. I also lean on AI coding assistants like Copilot and Claude to write, review, and debug code faster.
+
+I also work on **development and QA automation** — taking manual, repetitive processes (builds, testing, releases) and turning them into automated, solid, repeatable pipelines.
 
 ---
 
